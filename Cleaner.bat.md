@@ -1,0 +1,1 @@
+This file packaged in all zips is a OPTIONAL file to delete C:\Wii_Homebrew and C:\VWii_Homebrew. The reason this file is optional is some people might want to reuse the installer texts for multiple installs. (Heck you could make a version of the text that installs to multiple sd card roots.
