@@ -1,0 +1,3 @@
+In Version 1, there are some errors that do need fixing but for now the wiki will tell you what to do with the other zip files packaged in the release zips.
+For all the zips, the hackmii installer is bundled with it due to curl not working. When the script begins to download the other zip to be unziped you should move the hackmii installer zip to C:\Wii_Homebrew\sd or C:\VWii_Homebrew\sd so it  can be unziped and properly installed using the installer texts.
+For the VWii(WiiU) zip, wuphax is bundled as well due to the same error. Follow the same steps above.
