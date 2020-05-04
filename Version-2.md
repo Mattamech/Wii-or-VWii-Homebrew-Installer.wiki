@@ -1,0 +1,2 @@
+In Version 2, issue [#2](https://github.com/Mattamech/Wii-or-VWii-Homebrew-Installer/issues/2) is fixed and other general fixes to the code.
+Version 1 is still usable but it is recommended to use the latest version. 
